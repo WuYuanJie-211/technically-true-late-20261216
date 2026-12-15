@@ -2,7 +2,7 @@ import { chmodSync, mkdirSync, readFileSync, statSync, writeFileSync } from "nod
 import { dirname } from "node:path";
 
 const ENTRY =
-  "I was detained by an unavoidable biological process that required my eyes shut for eight hours; it released me at 9:06.";
+  "My neighbor caught me in the hallway and explained his gutter repair until 8:52.";
 
 const out = process.env.ENTRY_OUT ?? "/output/entry.txt";
 
